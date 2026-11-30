@@ -1,4 +1,4 @@
-# Desentope Já — Desentupidora 24h (SP e ABC)
+# Desentope Prime — Desentupidora 24h (SP e ABC)
 
 Site estático em Astro, baseado na estrutura do site da Dutra Hidráulica, com o visual do logo (preto, amarelo, vermelho e cromado).
 

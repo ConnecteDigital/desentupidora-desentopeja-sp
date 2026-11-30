@@ -29,12 +29,12 @@ export const servicos: Servico[] = [
     keyword: 'Desentupimento de pia 24 horas',
     resumo: 'Pia da cozinha ou do banheiro parada? Desentupimos com máquina, sem quebrar nada.',
     metaDescription:
-      'Desentupimento de pia de cozinha e banheiro 24h em São Paulo e no ABC. Gordura, resto de comida, sifão entupido. Chame a Desentope Já no WhatsApp.',
+      'Desentupimento de pia de cozinha e banheiro 24h em São Paulo e no ABC. Gordura, resto de comida, sifão entupido. Chame a Desentope Prime no WhatsApp.',
     icon: 'sink',
     destaque: true,
     intro: [
       'Pia da cozinha é campeã de entupimento: gordura, borra de café e restos de comida vão grudando no cano até a água parar de descer. No banheiro, o vilão costuma ser cabelo, creme dental e sabonete.',
-      'A Desentope Já atende 24 horas e usa máquina de cabo rotativo e desentupidor de pressão para limpar o sifão e o cano por dentro, sem quebrar a parede nem o piso sempre que possível.',
+      'A Desentope Prime atende 24 horas e usa máquina de cabo rotativo e desentupidor de pressão para limpar o sifão e o cano por dentro, sem quebrar a parede nem o piso sempre que possível.',
     ],
     sinais: [
       'Água descendo devagar ou parada na cuba',
@@ -65,7 +65,7 @@ export const servicos: Servico[] = [
     keyword: 'Desentupimento de vaso sanitário 24h',
     resumo: 'Vaso transbordando ou que não desce? Atendemos na hora, dia e noite.',
     metaDescription:
-      'Desentupimento de vaso sanitário 24 horas em São Paulo e no ABC. Vaso transbordando, descarga que não desce. Desentope Já: chame no WhatsApp.',
+      'Desentupimento de vaso sanitário 24 horas em São Paulo e no ABC. Vaso transbordando, descarga que não desce. Desentope Prime: chame no WhatsApp.',
     icon: 'toilet',
     destaque: true,
     intro: [
@@ -91,7 +91,7 @@ export const servicos: Servico[] = [
       },
       {
         q: 'Vocês atendem vaso entupido de madrugada?',
-        a: 'Sim. O atendimento da Desentope Já é 24 horas, todos os dias.',
+        a: 'Sim. O atendimento da Desentope Prime é 24 horas, todos os dias.',
       },
     ],
   },
@@ -101,7 +101,7 @@ export const servicos: Servico[] = [
     keyword: 'Desentupimento de ralo de banheiro e área',
     resumo: 'Ralo do box, da área de serviço ou do quintal empoçando? A gente resolve.',
     metaDescription:
-      'Desentupimento de ralo de banheiro, box, área de serviço e quintal 24h em São Paulo e no ABC. Água empoçando e mau cheiro? Chame a Desentope Já.',
+      'Desentupimento de ralo de banheiro, box, área de serviço e quintal 24h em São Paulo e no ABC. Água empoçando e mau cheiro? Chame a Desentope Prime.',
     icon: 'drain',
     intro: [
       'Ralo entupido deixa o box alagado no banho, a área de serviço empoçada e o quintal cheio de água quando chove. Cabelo, sabão, areia e folhas vão se acumulando na caixa sifonada e no cano.',
@@ -132,7 +132,7 @@ export const servicos: Servico[] = [
     keyword: 'Desentupimento de esgoto e rede de esgoto',
     resumo: 'Esgoto voltando ou transbordando na caixa de inspeção? Desobstruímos a rede.',
     metaDescription:
-      'Desentupimento de esgoto 24h em São Paulo e no ABC: rede, caixa de inspeção e tubulação. Casas, prédios e comércios. Chame a Desentope Já no WhatsApp.',
+      'Desentupimento de esgoto 24h em São Paulo e no ABC: rede, caixa de inspeção e tubulação. Casas, prédios e comércios. Chame a Desentope Prime no WhatsApp.',
     icon: 'pipe',
     destaque: true,
     intro: [
@@ -164,7 +164,7 @@ export const servicos: Servico[] = [
     keyword: 'Hidrojateamento de tubulação e esgoto',
     resumo: 'Jato de água em alta pressão para limpar tubulações com gordura e sujeira pesada.',
     metaDescription:
-      'Hidrojateamento de tubulação, esgoto e galerias em São Paulo e no ABC. Limpeza pesada com água em alta pressão. Chame a Desentope Já no WhatsApp.',
+      'Hidrojateamento de tubulação, esgoto e galerias em São Paulo e no ABC. Limpeza pesada com água em alta pressão. Chame a Desentope Prime no WhatsApp.',
     icon: 'jet',
     intro: [
       'O hidrojateamento usa água em alta pressão para limpar a parede interna do cano, removendo gordura endurecida, lodo e incrustações que a máquina comum não tira por completo.',

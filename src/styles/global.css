@@ -1,4 +1,4 @@
-/* Desentope Já — paleta tirada do logo: preto, amarelo, vermelho, cromado e azul da água */
+/* Desentope Prime — paleta tirada do logo: preto, amarelo, vermelho, cromado e azul da água */
 :root {
   --black: #070707;
   --black-2: #0f0f10;
@@ -79,6 +79,8 @@ p { margin: 0 0 1em; }
 }
 .hot { color: var(--red-2); text-shadow: 0 0 24px rgba(225, 6, 0, 0.45); }
 .yel { color: var(--yellow); }
+/* dourado do "PRIME" do logo */
+.prime { color: #ead39c; text-shadow: 0 0 22px rgba(234, 211, 156, 0.3); }
 
 /* ---------- Botões ---------- */
 .btn {

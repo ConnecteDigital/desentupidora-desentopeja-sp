@@ -4,8 +4,8 @@
 const PHONE_DIGITS = '5511945416519';
 
 export const site = {
-  name: 'Desentope Já',
-  legalName: 'Desentope Já Desentupidora 24h',
+  name: 'Desentope Prime',
+  legalName: 'Desentope Prime Desentupidora',
   // TODO: trocar pelo domínio definitivo quando estiver registrado
   url: 'https://desentopejasp.com.br',
   city: 'São Paulo',
@@ -19,7 +19,7 @@ export const site = {
     'Desentupidora 24 horas em São Paulo e no ABC. Desentupimento de pia, vaso sanitário, ralo, esgoto e hidrojateamento. Atendemos Itaim Bibi, Pinheiros, Perdizes, Tatuapé e ABC.',
 };
 
-export const DEFAULT_WHATSAPP_MESSAGE = 'Olá! Vim pelo site da Desentope Já e preciso de um desentupimento.';
+export const DEFAULT_WHATSAPP_MESSAGE = 'Olá! Vim pelo site da Desentope Prime e preciso de um desentupimento.';
 
 export function whatsappUrl(message: string = DEFAULT_WHATSAPP_MESSAGE) {
   return `https://api.whatsapp.com/send?phone=${site.phoneDigits}&text=${encodeURIComponent(message)}`;

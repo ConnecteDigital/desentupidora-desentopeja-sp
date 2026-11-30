@@ -6,8 +6,8 @@ const arquivos = import.meta.glob<{ default: ImageMetadata }>('../assets/fotos/*
 
 // Texto alternativo de cada foto (para o Google e acessibilidade). Ajustar quando as fotos reais chegarem.
 const alts: Record<string, string> = {
-  'desentupimento-de-pia': 'Técnico da Desentope Já desentupindo pia de cozinha',
-  'desentupimento-de-vaso-sanitario': 'Desentupimento de vaso sanitário feito pela Desentope Já',
+  'desentupimento-de-pia': 'Técnico da Desentope Prime desentupindo pia de cozinha',
+  'desentupimento-de-vaso-sanitario': 'Desentupimento de vaso sanitário feito pela Desentope Prime',
   'desentupimento-de-ralo': 'Limpeza de ralo e caixa sifonada entupidos',
   'desentupimento-de-esgoto': 'Máquina de desentupimento na caixa de inspeção de esgoto',
   hidrojateamento: 'Hidrojateamento de tubulação de esgoto com água em alta pressão',
@@ -21,7 +21,7 @@ export interface Foto {
 export function fotoDoServico(slug: string): Foto | undefined {
   const mod = arquivos[`../assets/fotos/${slug}.jpg`];
   if (!mod) return undefined;
-  return { src: mod.default, alt: alts[slug] ?? 'Serviço realizado pela Desentope Já' };
+  return { src: mod.default, alt: alts[slug] ?? 'Serviço realizado pela Desentope Prime' };
 }
 
 // Quantas fotos de serviço já existem (a galeria só aparece quando houver fotos)

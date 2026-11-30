@@ -20,7 +20,7 @@ export const T = {
   backup: 0.2, // água suja começa a voltar pelo ralo
   grateOff: 1.25, // grelha sai
   cableIn: 1.55, // cabo começa a entrar
-  unclog: 2.35, // cabo chega no entupimento ("Desentope Já!")
+  unclog: 2.35, // cabo chega no entupimento ("Desentope Prime!")
   gulp: 2.75, // água começa a descer
   drained: 3.65, // ralo livre ("Atendimento 24 horas")
   cableOut: 3.7,

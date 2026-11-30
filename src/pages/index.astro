@@ -20,7 +20,7 @@ import { getCollection } from 'astro:content';
 const faq = [
   {
     q: 'A desentupidora atende 24 horas mesmo?',
-    a: 'Sim. A Desentope Já atende 24 horas por dia, 7 dias por semana, inclusive fins de semana e feriados.',
+    a: 'Sim. A Desentope Prime atende 24 horas por dia, 7 dias por semana, inclusive fins de semana e feriados.',
   },
   {
     q: 'Quais regiões vocês atendem?',
@@ -35,7 +35,7 @@ const faq = [
     a: 'Sim. Além de casas e apartamentos, atendemos condomínios, restaurantes, lojas e empresas, inclusive fora do horário comercial.',
   },
   {
-    q: 'Como chamo a Desentope Já?',
+    q: 'Como chamo a Desentope Prime?',
     a: 'É só chamar no WhatsApp ou ligar. Conte o que está entupido e o endereço; se puder, mande uma foto ou vídeo.',
   },
 ];
@@ -55,7 +55,7 @@ const posts = (await getCollection('blog'))
 ---
 
 <Base
-  title="Desentupidora 24h em São Paulo e ABC | Desentope Já"
+  title="Desentupidora 24h em São Paulo e ABC | Desentope Prime"
   description={site.description}
   schema={[faqSchema(faq)]}
 >
@@ -91,7 +91,7 @@ const posts = (await getCollection('blog'))
         <span class="eyebrow"><span class="pulse" aria-hidden="true"></span> Plantão 24 horas · SP e ABC</span>
         <h1>
           <span class="line chrome">Entupiu?</span>
-          <span class="line hot">Desentope Já!</span>
+          <span class="line">Desentope <span class="prime">Prime</span></span>
           <span class="h1-sub">Desentupidora 24 horas em São Paulo e ABC</span>
         </h1>
         <p class="hero-lead">
@@ -142,7 +142,7 @@ const posts = (await getCollection('blog'))
       </div>
       <div class="services-grid">
         {servicos.map((s) => <ServiceCard servico={s} />)}
-        <a class="service-card" href={whatsappUrl('Olá! Vim pelo site da Desentope Já e tenho um entupimento para resolver.')} target="_blank" rel="noopener" style="background:linear-gradient(160deg,#1a0200,#0f0f10);border-color:rgba(225,6,0,.5)">
+        <a class="service-card" href={whatsappUrl('Olá! Vim pelo site da Desentope Prime e tenho um entupimento para resolver.')} target="_blank" rel="noopener" style="background:linear-gradient(160deg,#1a0200,#0f0f10);border-color:rgba(225,6,0,.5)">
           <span class="service-icon" style="background:linear-gradient(145deg,#1fae4b,#189a41);color:#fff"><Icon name="whatsapp" size={30} /></span>
           <h3>Outro entupimento?</h3>
           <p>Mande uma foto ou vídeo pelo WhatsApp e a gente diz na hora como resolver.</p>
@@ -186,7 +186,7 @@ const posts = (await getCollection('blog'))
       </div>
       <div>
         <div class="section-head">
-          <span class="eyebrow">Por que a Desentope Já</span>
+          <span class="eyebrow">Por que a Desentope Prime</span>
           <h2>Desentupidora de <span class="yel">confiança</span>, a qualquer hora</h2>
           <p>Equipe preparada e equipamento profissional para resolver de uma pia entupida a uma rede de esgoto inteira.</p>
         </div>
@@ -221,7 +221,7 @@ const posts = (await getCollection('blog'))
           <div class="section-head">
             <span class="eyebrow">Trabalhos realizados</span>
             <h2>Serviços que já fizemos</h2>
-            <p>Fotos reais de atendimentos da Desentope Já.</p>
+            <p>Fotos reais de atendimentos da Desentope Prime.</p>
           </div>
           <Gallery limit={8} />
         </div>

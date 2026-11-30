@@ -30,7 +30,7 @@ const crumbs = [
 const faq = [
   {
     q: `A desentupidora atende ${bairro.em} 24 horas?`,
-    a: `Sim. A Desentope Já atende ${bairro.em} 24 horas por dia, inclusive fins de semana e feriados.`,
+    a: `Sim. A Desentope Prime atende ${bairro.em} 24 horas por dia, inclusive fins de semana e feriados.`,
   },
   {
     q: `Atendem também ${bairro.vizinhos.slice(0, 2).join(' e ')}?`,
@@ -46,12 +46,12 @@ const faq = [
   },
 ];
 const outrosBairros = bairros.filter((b) => b.slug !== bairro.slug);
-const msg = `Olá! Vim pelo site da Desentope Já e preciso de desentupidora ${bairro.em}.`;
+const msg = `Olá! Vim pelo site da Desentope Prime e preciso de desentupidora ${bairro.em}.`;
 ---
 
 <Base
-  title={`Desentupidora ${bairro.em} 24h | Desentope Já`}
-  description={`Desentupidora 24 horas ${bairro.em} (${onde}). Pia, vaso sanitário, ralo, esgoto e hidrojateamento. Chame a Desentope Já no WhatsApp.`}
+  title={`Desentupidora ${bairro.em} 24h | Desentope Prime`}
+  description={`Desentupidora 24 horas ${bairro.em} (${onde}). Pia, vaso sanitário, ralo, esgoto e hidrojateamento. Chame a Desentope Prime no WhatsApp.`}
   schema={[faqSchema(faq), breadcrumbSchema(crumbs)]}
 >
   <section class="hero page-hero">
@@ -60,7 +60,7 @@ const msg = `Olá! Vim pelo site da Desentope Já e preciso de desentupidora ${b
       <span class="eyebrow">{ehCidade ? 'ABC Paulista' : `${bairro.zona} · São Paulo`}</span>
       <h1>Desentupidora {bairro.em} <span class="hot">24 horas</span></h1>
       <p class="hero-lead">
-        Entupiu {bairro.em}? A Desentope Já atende 24 horas para desentupir pia, vaso, ralo e esgoto, em
+        Entupiu {bairro.em}? A Desentope Prime atende 24 horas para desentupir pia, vaso, ralo e esgoto, em
         casas, prédios e comércios.
       </p>
       <CtaButtons message={msg} />
