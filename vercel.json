@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/servicos/desentupimento-de-pia/", "destination": "/servicos/desentupidora-de-pia/", "permanent": true },
+    { "source": "/servicos/desentupimento-de-vaso-sanitario/", "destination": "/servicos/desentupidora-de-vaso-sanitario/", "permanent": true },
+    { "source": "/servicos/desentupimento-de-ralo/", "destination": "/servicos/desentupidora-de-ralo/", "permanent": true },
+    { "source": "/servicos/desentupimento-de-esgoto/", "destination": "/servicos/desentupidora-de-esgoto/", "permanent": true }
+  ]
+}

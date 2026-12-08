@@ -35,6 +35,9 @@ const faq = [
   },
 ];
 const foto = fotoDoServico(servico.slug);
+// palavra-chave nos subtítulos (ajuda o índice de qualidade do Google Ads)
+const kw = servico.nome.toLowerCase();
+const ehDesentupidora = kw.startsWith('desentupidora');
 const outros = servicos.filter((s) => s.slug !== servico.slug).slice(0, 8);
 const msg = `Olá! Vim pelo site da Desentope Prime e preciso de ${servico.nome.toLowerCase()}.`;
 ---
@@ -68,13 +71,13 @@ const msg = `Olá! Vim pelo site da Desentope Prime e preciso de ${servico.nome.
           )
         }
 
-        <h2>Quando chamar a desentupidora</h2>
+        <h2>{ehDesentupidora ? `Quando chamar uma ${kw}` : `Quando fazer ${kw}`}</h2>
         <ul>{servico.sinais.map((s) => <li>{s}</li>)}</ul>
 
-        <h2>Como fazemos o serviço</h2>
+        <h2>{ehDesentupidora ? `Como trabalha nossa ${kw}` : `Como fazemos o ${kw}`}</h2>
         <ol>{servico.comoFazemos.map((s) => <li>{s}</li>)}</ol>
 
-        <h2>Por que chamar a Desentope Prime</h2>
+        <h2>Por que escolher a Desentope Prime como {ehDesentupidora ? kw : 'desentupidora'}</h2>
         <ul>
           <li>Atendimento 24 horas, inclusive fins de semana e feriados</li>
           <li>Máquinas profissionais, sem quebra-quebra na maioria dos casos</li>
@@ -82,10 +85,10 @@ const msg = `Olá! Vim pelo site da Desentope Prime e preciso de ${servico.nome.
           <li>Atendemos casas, apartamentos, condomínios e comércios</li>
         </ul>
 
-        <h2>Perguntas frequentes</h2>
+        <h2>Perguntas frequentes sobre {kw}</h2>
         <FaqList items={faq} />
 
-        <h2>{servico.nome} por bairro</h2>
+        <h2>{servico.nome} em São Paulo e no ABC</h2>
         <p>
           Atendemos {servico.nome.toLowerCase()} 24 horas em:
           {bairros.map((b, i) => (
@@ -98,12 +101,12 @@ const msg = `Olá! Vim pelo site da Desentope Prime e preciso de ${servico.nome.
 
       <aside class="sidebar">
         <div class="side-card">
-          <h2>Atendimento imediato</h2>
+          <h2>{servico.nome} 24h agora</h2>
           <p>Fale agora com a Desentope Prime pelo WhatsApp ou telefone. Plantão 24 horas.</p>
           <CtaButtons message={msg} size="md" />
         </div>
         <div class="side-list">
-          <h2>Outros serviços</h2>
+          <h2>Outros serviços da desentupidora</h2>
           <ul>
             {outros.map((s) => <li><a href={`/servicos/${s.slug}/`}>{s.nome}</a></li>)}
             <li><a href="/servicos/"><strong>Ver todos <Icon name="arrow" size={14} /></strong></a></li>
@@ -119,7 +122,7 @@ const msg = `Olá! Vim pelo site da Desentope Prime e preciso de ${servico.nome.
         <div class="container">
           <div class="section-head">
             <span class="eyebrow">Trabalhos realizados</span>
-            <h2>Outros serviços que fizemos</h2>
+            <h2>Trabalhos da nossa desentupidora</h2>
           </div>
           <Gallery limit={8} exclude={servico.slug} />
         </div>

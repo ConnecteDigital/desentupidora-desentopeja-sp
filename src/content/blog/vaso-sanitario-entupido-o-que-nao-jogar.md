@@ -2,7 +2,7 @@
 titulo: 'Vaso sanitário entupido: o que nunca jogar na privada'
 descricao: 'Os itens que mais entopem vaso sanitário e esgoto, e como agir quando o vaso começa a transbordar.'
 data: 2026-11-18
-servico: desentupimento-de-vaso-sanitario
+servico: desentupidora-de-vaso-sanitario
 ---
 
 A maioria dos vasos entupidos que atendemos tem a mesma causa: alguma coisa que nunca deveria ter ido para a privada.

@@ -6,10 +6,10 @@ const arquivos = import.meta.glob<{ default: ImageMetadata }>('../assets/fotos/*
 
 // Texto alternativo de cada foto (para o Google e acessibilidade). Ajustar quando as fotos reais chegarem.
 const alts: Record<string, string> = {
-  'desentupimento-de-pia': 'Técnico da Desentope Prime desentupindo pia de cozinha',
-  'desentupimento-de-vaso-sanitario': 'Desentupimento de vaso sanitário feito pela Desentope Prime',
-  'desentupimento-de-ralo': 'Limpeza de ralo e caixa sifonada entupidos',
-  'desentupimento-de-esgoto': 'Máquina de desentupimento na caixa de inspeção de esgoto',
+  'desentupidora-de-pia': 'Técnico da Desentope Prime desentupindo pia de cozinha',
+  'desentupidora-de-vaso-sanitario': 'Desentupimento de vaso sanitário feito pela Desentope Prime',
+  'desentupidora-de-ralo': 'Limpeza de ralo e caixa sifonada entupidos',
+  'desentupidora-de-esgoto': 'Máquina de desentupimento na caixa de inspeção de esgoto',
   hidrojateamento: 'Hidrojateamento de tubulação de esgoto com água em alta pressão',
 };
 

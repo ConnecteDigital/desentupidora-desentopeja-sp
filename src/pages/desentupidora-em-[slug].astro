@@ -77,10 +77,17 @@ const msg = `Olá! Vim pelo site da Desentope Prime e preciso de desentupidora $
           que a equipe sai com as máquinas certas para o seu tipo de entupimento.
         </p>
 
-        <h2>O que desentupimos {bairro.em}</h2>
-        <ul>
-          {servicos.map((s) => <li><a href={`/servicos/${s.slug}/`}>{s.nome}</a>: {s.resumo}</li>)}
-        </ul>
+        <h2>Serviços de desentupidora {bairro.em}</h2>
+        {
+          servicos.map((s) => (
+            <>
+              <h3>{s.nome} {bairro.em}</h3>
+              <p>
+                {s.resumo} <a href={`/servicos/${s.slug}/`}>Saiba mais sobre {s.nome.toLowerCase()}</a>.
+              </p>
+            </>
+          ))
+        }
 
         <h2>Perguntas frequentes</h2>
         <FaqList items={faq} />
@@ -106,7 +113,7 @@ const msg = `Olá! Vim pelo site da Desentope Prime e preciso de desentupidora $
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Serviços {bairro.em}</span>
-        <h2>Desentupimento {bairro.em}</h2>
+        <h2>Desentupidora {bairro.em}: todos os serviços</h2>
       </div>
       <div class="services-grid">
         {servicos.map((s) => <ServiceCard servico={s} />)}

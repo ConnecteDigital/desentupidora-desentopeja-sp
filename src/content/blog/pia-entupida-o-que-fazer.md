@@ -2,7 +2,7 @@
 titulo: 'Pia entupida: o que fazer antes de chamar a desentupidora'
 descricao: 'Passo a passo seguro para tentar desentupir a pia da cozinha em casa, o que evitar e quando é hora de chamar um profissional.'
 data: 2026-11-20
-servico: desentupimento-de-pia
+servico: desentupidora-de-pia
 ---
 
 A pia da cozinha parou de descer? Antes de qualquer coisa, **pare de usar a pia** para não piorar o entupimento nem transbordar água suja.
